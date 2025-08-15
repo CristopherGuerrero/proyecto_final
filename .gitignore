@@ -1,0 +1,29 @@
+@"
+# Build / IDE
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Publicaciones
+**/publish/
+**/dist/
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Bases de datos locales
+*.db
+src/services/ApiService/Data/mygram.db
+
+# Node (por si acaso)
+node_modules/
+
+# Archivos grandes temporales
+*.zip
+"@ | Set-Content -Encoding UTF8 .gitignore

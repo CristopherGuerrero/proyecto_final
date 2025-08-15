@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyGram</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <nav class="navbar">
+      <h1 class="logo">MyGram</h1>
+      <ul class="nav-links">
+        <li><a href="#" id="nav-home">Inicio</a></li>
+        <li><a href="#" id="nav-upload">Subir Post</a></li>
+        <li><a href="#" id="nav-profile">Mi Perfil</a></li>
+        <li><a href="#" id="nav-analysis">Análisis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home-section" class="active-section">
+      <h2>Feed de Posts</h2>
+      <div id="posts-container" class="instagram-feed"></div>
+    </section>
+
+    <section id="upload-section" class="hidden-section">
+      <h2>Subir Nuevo Post</h2>
+      <form id="upload-form" class="upload-form">
+        <input type="file" id="post-image" accept="image/*" required />
+        <textarea id="post-caption" placeholder="Escribe tu pie de foto..." rows="4" required></textarea>
+        <input type="datetime-local" id="post-date" required />
+        <input type="text" id="post-location" placeholder="Ubicación (ej: Desierto de Atacama, Chile)" />
+        <button type="submit">Publicar</button>
+      </form>
+      <div id="image-preview" class="image-preview"></div>
+    </section>
+
+    <section id="profile-section" class="hidden-section">
+      <h2>Mi Perfil</h2>
+      <div class="profile-info">
+        <img src="assets/profile.png" alt="Foto de perfil" class="profile-avatar" />
+        <h3>Nombre de Usuario</h3>
+        <p>¡Bienvenido a tu perfil de MyGram!</p>
+      </div>
+      <div id="my-posts-container" class="instagram-feed"></div>
+    </section>
+
+    <section id="analysis-section" class="hidden-section">
+      <h2>Análisis de Posts</h2>
+      <div class="analysis-results">
+        <h3>Palabras Más Usadas en Captions</h3>
+        <div id="word-frequency-chart-container" class="chart-container">
+          <canvas id="word-frequency-chart"></canvas>
+        </div>
+        <h3>Frecuencia de Publicaciones (días entre posts)</h3>
+        <div id="post-frequency-chart-container" class="chart-container">
+          <canvas id="post-frequency-chart"></canvas>
+        </div>
+        <h3>Sugerencias y Análisis de Contenido</h3>
+        <ul id="suggested-times-list" class="suggested-times"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

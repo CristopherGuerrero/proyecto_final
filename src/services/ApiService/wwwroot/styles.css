@@ -1,0 +1,33 @@
+/* (igual a la versión anterior) CSS del feed y análisis */ 
+body { font-family: Arial, sans-serif; background-color: #fafafa; margin: 0; padding: 0; color: #262626; }
+.main-header { background-color: #fff; border-bottom: 1px solid #dbdbdb; padding: 10px 0; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.navbar { display: flex; justify-content: space-between; align-items: center; max-width: 935px; margin: 0 auto; padding: 0 20px; }
+.logo { font-size: 32px; color: #262626; margin: 0; }
+.nav-links { list-style: none; margin: 0; padding: 0; display: flex; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { text-decoration: none; color: #0095f6; font-weight: bold; font-size: 14px; transition: color 0.2s; }
+.nav-links a:hover { color: #0056b3; }
+.container { max-width: 935px; margin: 0 auto; padding: 20px; }
+.hidden-section { display: none; } .active-section { display: block; }
+.instagram-feed { display: grid; gap: 20px; justify-content: center; }
+.post { background:#fff; border:1px solid #dbdbdb; border-radius:3px; margin-bottom:20px; width:100%; max-width:500px; box-shadow:0 1px 3px rgba(0,0,0,0.05); }
+.post img { width:100%; display:block; border-bottom:1px solid #eee; }
+.post-info { padding:15px; }
+.post-caption { font-size:14px; margin:0 0 10px 0; line-height:1.4; }
+.post-likes, .post-location { font-size:13px; font-weight:bold; margin-bottom:5px; }
+.post-date { font-size:11px; color:#8e8e8e; text-transform:uppercase; margin-top:10px; }
+.upload-form { background:#fff; padding:20px; border:1px solid #dbdbdb; border-radius:5px; display:flex; flex-direction:column; gap:15px; max-width:500px; margin:20px auto; }
+.upload-form input[type="file"], .upload-form textarea, .upload-form input[type="datetime-local"], .upload-form input[type="text"] { width:calc(100% - 20px); padding:10px; border:1px solid #dbdbdb; border-radius:3px; font-size:14px; }
+.upload-form button { background:#0095f6; color:#fff; border:none; padding:10px 15px; border-radius:3px; font-size:16px; cursor:pointer; transition:background 0.2s; }
+.upload-form button:hover { background:#007bb5; }
+.image-preview { margin-top:15px; text-align:center; }
+.preview-image { max-width:100%; height:auto; border:1px solid #eee; border-radius:3px; }
+.profile-info { text-align:center; margin-bottom:30px; background:#fff; padding:20px; border:1px solid #dbdbdb; border-radius:5px; }
+.profile-avatar { width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:15px; border:2px solid #ddd; }
+.profile-info h3 { margin:0 0 5px 0; font-size:24px; color:#262626; }
+.profile-info p { font-size:16px; color:#8e8e8e; }
+.analysis-results { background:#fff; padding:20px; border:1px solid #dbdbdb; border-radius:5px; margin-top:20px; }
+.analysis-results h3 { font-size:20px; color:#262626; margin-top:25px; margin-bottom:15px; border-bottom:1px solid #eee; padding-bottom:10px; }
+.chart-container { margin-bottom:30px; max-width:600px; margin:0 auto; padding:15px; background:#fcfcfc; border:1px solid #eee; border-radius:5px; box-shadow: inset 0 0 5px rgba(0,0,0,0.05); }
+.suggested-times { list-style:none; padding:0; }
+.suggested-times li { background:#e6f7ff; border:1px solid #bae7ff; padding:10px 15px; margin-bottom:10px; border-radius:4px; color:#0056b3; font-weight:bold; font-size:15px; }

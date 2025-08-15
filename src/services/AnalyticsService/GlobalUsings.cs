@@ -1,0 +1,6 @@
+global using Microsoft.AspNetCore.Builder;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Hosting;
+global using AnalyticsService.Services;
+global using AnalyticsService.Interfaces;
+global using AnalyticsService.Models;
